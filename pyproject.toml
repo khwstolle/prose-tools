@@ -4,7 +4,7 @@ build-backend = "maturin"
 
 [project]
 name = "prose-tools"
-version = "1.0.1"
+version = "2.0.0"
 description = "Format prose, predict line breaks, and train formatting models."
 readme = "README.md"
 license = "MIT"

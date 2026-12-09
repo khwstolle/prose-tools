@@ -23,7 +23,7 @@ CACHED_MINI_MODEL = _find_cached_mini_model()
 
 
 def test_exports_and_version():
-    assert prose.__version__ == "1.0.1"
+    assert prose.__version__ == "2.0.0"
     assert hasattr(prose, "Formatter")
     assert hasattr(prose, "TokenPrediction")
     assert hasattr(prose, "format_text")
@@ -48,7 +48,7 @@ def test_python_module_cli_version():
         text=True,
         check=True,
     )
-    assert proc.stdout.strip() == "prose 1.0.1"
+    assert proc.stdout.strip() == "prose 2.0.0"
 
 
 def test_python_module_cli_error_has_no_traceback(tmp_path):
