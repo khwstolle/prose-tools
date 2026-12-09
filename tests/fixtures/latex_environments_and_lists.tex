@@ -1,0 +1,38 @@
+\documentclass{article}
+\begin{document}
+
+\begin{abstract}
+	The present book is intended, as far as possible, to give an exact insight into the theory of Relativity to those readers who, from a general scientific and philosophical point of view, are interested in the theory. Even a body acquiring energy changes its inertial mass according to $E = mc^2$.
+\end{abstract}
+
+\begin{itemize}
+	\item Every reference-body has its own particular time, and unless we are told the reference-body to which the statement of time refers, there is no meaning in a statement of the time of an event.
+	\item Two events which are simultaneous with reference to the embankment are not simultaneous with respect to the moving train, because the train is hastening toward the beam of light coming from the front.
+\end{itemize}
+
+\begin{enumerate}
+	\item[Case 1.] An observer standing on the embankment sees both flashes of lightning at the same instant, since the distances to the two ends are equal.
+	\item A passenger seated in the middle of the railway carriage receives the forward beam slightly earlier than the beam arriving from behind.
+\end{enumerate}
+
+\begin{quote}
+	If a body takes up an amount of energy, then its inertial mass increases by that energy divided by the square of the velocity of light, uniting two classical conservation laws into a single principle.
+\end{quote}
+
+\begin{tabular}{ll}
+	Frame & Velocity \\
+	K     & 0        \\
+	K'    & v        \\
+\end{tabular}
+
+\begin{verbatim}
+verbatim_block: x' = (x - v*t) / sqrt(1 - v^2 / c^2)
+\end{verbatim}
+
+\begin{lstlisting}
+fn lorentz_factor(beta: f64) -> f64 {
+    1.0 / (1.0 - beta * beta).sqrt()
+}
+\end{lstlisting}
+
+\end{document}

@@ -1,0 +1,56 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+      - master
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  rust:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: clippy, rustfmt
+      - uses: Swatinem/rust-cache@v2
+      - name: Check Rust formatting
+        run: cargo fmt --all -- --check
+      - name: Run Rust tests
+        run: cargo test -p prose-tools
+      - name: Run Clippy
+        run: cargo clippy -p prose-tools -p prose-python --all-targets -- -D warnings
+      - name: Dry-run crates.io package
+        run: cargo publish --dry-run -p prose-tools
+
+  python:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - name: Install build and test dependencies
+        run: |
+          python -m venv .venv
+          .venv/bin/python -m pip install --upgrade pip maturin numpy pytest ruff
+      - name: Build Python extension
+        env:
+          VIRTUAL_ENV: ${{ github.workspace }}/.venv
+        run: .venv/bin/maturin develop --manifest-path crates/prose-python/Cargo.toml
+      - name: Run Python tests
+        run: .venv/bin/pytest -q tests
+      - name: Lint and check formatting for Python sources, tests, and examples
+        run: |
+          .venv/bin/ruff check python tests examples
+          .venv/bin/ruff format --check python tests examples

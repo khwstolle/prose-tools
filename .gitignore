@@ -1,0 +1,29 @@
+# Rust
+target/
+**/target/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+.venv/
+.uv_cache/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Nix
+result
+result-*
+.direnv/
+.pre-commit-config.yaml
+
+# Local models, datasets, and training outputs
+models/
+vendor/
+checkpoints/
+data/
+*.local.toml

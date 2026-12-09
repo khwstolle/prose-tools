@@ -1,0 +1,15 @@
+# Example configuration for prose ($PROSE_CONFIG, $PROSE_CONFIG_DIR/config.toml, or $XDG_CONFIG_HOME/prose/config.toml)
+
+[model]
+# Local directory path, alias ("mini", "small"), or Hugging Face repo ID.
+name = "khwstolle/prose-format-bert-small"
+
+[formatting]
+min_tokens_per_line = 8
+max_tokens_per_line = 10
+# Supported algorithms: "optimal" ("shortest-path") or "argmax".
+algorithm = "optimal"
+
+[server]
+host = "127.0.0.1"
+port = 8765

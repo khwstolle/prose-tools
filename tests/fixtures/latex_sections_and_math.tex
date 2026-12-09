@@ -1,0 +1,33 @@
+\documentclass{article}
+\usepackage{amsmath}
+\newcommand{\vel}{v}
+\title{On Coordinate Systems and Light Propagation}
+\author{Albert Einstein}
+
+\begin{document}
+
+\section{The Lorentz Transformation}
+
+A light-signal, which is proceeding along the positive axis of $x$, is transmitted according to the equation $x = ct$ in the stationary system~\cite{lorentz1904,einstein1905}. Since the same light-signal has to be transmitted relative to the moving system with the velocity $c$, the propagation relative to that frame obeys an analogous linear relation.
+
+\begin{equation}
+	x - ct = 0
+\end{equation}
+
+\subsection{Propagation of Light}
+
+Those space-time points which satisfy the first condition must also satisfy the second, and this holds in general when $(x' - ct') = \lambda (x - ct)$ for a constant factor $\lambda$~\cite{einstein1905}.
+
+\[
+	x' + ct' = \mu (x + ct)
+\]
+
+\paragraph{Space-time relations.}
+By combining the forward and backward light relations and evaluating the motion of the moving origin at velocity $\vel$, we obtain the linear transformation between both coordinate systems.
+
+\begin{align}
+	x' & = \frac{x - \vel t}{\sqrt{1 - \vel^2 / c^2}},       \\
+	t' & = \frac{t - (\vel / c^2) x}{\sqrt{1 - \vel^2 / c^2}}.
+\end{align}
+
+\end{document}
