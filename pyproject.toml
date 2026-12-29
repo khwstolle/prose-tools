@@ -25,6 +25,7 @@ classifiers = [
 
 [project.urls]
 Homepage = "https://github.com/khwstolle/prose-tools"
+Documentation = "https://docs.khws.io/prose-tools/"
 Repository = "https://github.com/khwstolle/prose-tools"
 Issues = "https://github.com/khwstolle/prose-tools/issues"
 

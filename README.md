@@ -149,6 +149,8 @@ for runnable files and scripts.
 
 ## Guides
 
+The documentation is published at <https://docs.khws.io/prose-tools/>.
+
 - [Configuration](docs/configuration.md)
 - [HTTP server and MCP](docs/server.md)
 - [Training and export](docs/training.md)

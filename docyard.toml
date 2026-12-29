@@ -1,0 +1,15 @@
+# The Prose Tools documentation site, published at https://docs.khws.io/prose-tools.
+# Build it with `docyard build`, edit it with `docyard dev`.
+
+[site]
+title = "Prose Tools"
+description = "Formatter for plain text, LaTeX, and Markdown that breaks lines between chunks of information."
+url = "https://docs.khws.io/prose-tools"
+repo = "https://github.com/khwstolle/prose-tools"
+content = "docs"
+# Kept apart from dist/, where the wheel and sdist are built.
+output = "dist-docs"
+
+# The design, the bar, and the menu of sites come from docs.khws.io.
+[family]
+root = "git+https://github.com/khwstolle/khwstolle.github.io"

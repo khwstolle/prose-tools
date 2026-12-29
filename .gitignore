@@ -27,3 +27,7 @@ vendor/
 checkpoints/
 data/
 *.local.toml
+
+# Documentation site (docyard)
+.docyard/
+dist-docs/
