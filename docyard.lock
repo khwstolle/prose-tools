@@ -1,10 +1,10 @@
 {
-  "docyard": "1.1.4",
+  "docyard": "1.1.5",
   "docyardFollows": "family",
   "lockVersion": 1,
   "sources": {
     "family": {
-      "commit": "776b1546f77d729601eae0fd01ab6b707ed04c29",
+      "commit": "480750e7e2bcd4a128f693a45b29df1b4da6fad5",
       "ref": "refs/heads/master",
       "src": "git+https://github.com/khwstolle/khwstolle.github.io",
       "url": "https://github.com/khwstolle/khwstolle.github.io"
